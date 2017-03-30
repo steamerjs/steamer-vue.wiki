@@ -33,7 +33,7 @@
 
 * `webpack,cssModule` [Boolean] 是否启用css模块化
 
-* `webpack.spriteMode` [String] 合图，normal (仅1倍图) , retinaonly (仅2倍图), retina (包括1倍及2倍图) 
+* `webpack.spriteMode` [String] 合图，normal (仅1倍图) , retinaonly (仅2倍图), retina (包括1倍及2倍图) , none (不使用合图)
 
 * `webpack.spriteStyle` [String] 合图样式, less 或 stylus
 
